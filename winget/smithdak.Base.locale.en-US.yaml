@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+PackageIdentifier: smithdak.Base
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: smithdak
+PackageName: Base
+PackageUrl: https://smithdak.github.io/base/
+License: MIT
+LicenseUrl: https://github.com/smithdak/base/blob/main/LICENSE
+ShortDescription: Repository operating-model core for Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, and Antigravity.
+ReleaseNotesUrl: https://github.com/smithdak/base/releases/tag/v1.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
