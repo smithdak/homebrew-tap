@@ -1,24 +1,24 @@
 class Base < Formula
   desc "Repository operating-model core for Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, and Antigravity"
   homepage "https://smithdak.github.io/base/"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/smithdak/base/releases/download/v1.0.0/base-v1.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6bacc9008325780ba23c49f49b9887772e1304a84ab035d52e61860451f34072"
+      url "https://github.com/smithdak/base/releases/download/v1.0.1/base-v1.0.1-aarch64-apple-darwin.tar.gz"
+      sha256 "0de5090aeb4caaff99fd3c3914c98e9723cb387e3b8f5f6ca165776f475aaeea"
     end
     on_intel do
-      url "https://github.com/smithdak/base/releases/download/v1.0.0/base-v1.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "0ab6aa0201be9aa6c39e8dc7368aa53e15dd0bb0a77d59a658162c564fe973e7"
+      url "https://github.com/smithdak/base/releases/download/v1.0.1/base-v1.0.1-x86_64-apple-darwin.tar.gz"
+      sha256 "c8e11ba368d810e6dd8694fe859c919a833d7716d04dc01bcf31c729045eb82a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/smithdak/base/releases/download/v1.0.0/base-v1.0.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "18c86d7d4f18b9d695f05af8051196b1bd217e3a266468a2670f53788486874d"
+      url "https://github.com/smithdak/base/releases/download/v1.0.1/base-v1.0.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ffd0a2c477577e8407bc78120b2279739aa5f09e1deb724b826a35b207494538"
     end
   end
 
