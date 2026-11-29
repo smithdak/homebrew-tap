@@ -1,6 +1,6 @@
 # Homebrew Tap for Base
 
-Official Homebrew tap for [`smithdak/base`](https://github.com/smithdak/base) — the repository operating-model compiler, runtime guardrail enforcer, org-wide fleet auditor, and compliance packet generator for Claude Code, Codex, GitHub Copilot, and Cursor.
+Official Homebrew tap for [`smithdak/base`](https://github.com/smithdak/base) — the repository operating-model compiler, runtime guardrail enforcer, org-wide fleet auditor, and compliance packet generator for Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, and Antigravity.
 
 ## Install
 
