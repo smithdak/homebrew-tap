@@ -1,12 +1,12 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Repository operating-model core for Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, and Antigravity",
     "homepage": "https://smithdak.github.io/base/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/smithdak/base/releases/download/v1.0.0/base-v1.0.0-x86_64-pc-windows-msvc.zip",
-            "hash": "0ff1cdca984f190d86cddec2839b5ebeb2fca2a7c71b0da33a45b8b7a20ca9d1"
+            "url": "https://github.com/smithdak/base/releases/download/v1.0.1/base-v1.0.1-x86_64-pc-windows-msvc.zip",
+            "hash": "4f2b28585c76f93cdccdf6c1696994f8b3bc7d461639c2e65d09a3070ccded45"
         }
     },
     "bin": "base.exe",
